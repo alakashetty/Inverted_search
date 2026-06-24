@@ -1,0 +1,2 @@
+echo "Hi hello how are you ? Hi Hello Hi Hi Hi Hi Hello" > file1.txt
+echo "Hi Hello this is inverted search project." > file2.txt
